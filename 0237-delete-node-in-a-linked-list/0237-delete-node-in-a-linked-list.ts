@@ -14,11 +14,6 @@
  Do not return anything, modify it in-place instead.
  */
 function deleteNode(node: ListNode | null): void {
-    let tmp = node;
-    while(tmp.next !== null) {
-        tmp.val = tmp.next.val;
-        if(tmp.next.next != null) tmp = tmp.next;
-        else break;
-    }
-    tmp.next = null;
+    node.val = node.next.val;
+    node.next = node.next.next;
 };
